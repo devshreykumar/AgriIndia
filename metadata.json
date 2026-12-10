@@ -1,0 +1,6 @@
+{
+  "name": "AgriIndia",
+  "description": "Empowering Farmers. Connecting India. Digital agricultural marketplace connecting Indian farmers directly with consumers, suppliers, and business buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
